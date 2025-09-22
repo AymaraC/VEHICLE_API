@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "vehicle_api",
+  "version": "1.0.0",
+  "description": "Simulacro de TP integrador",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Aymara Cabanal",
+  "license": "ISC",
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}

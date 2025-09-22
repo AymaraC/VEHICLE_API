@@ -1,0 +1,13 @@
+[{
+    "id":"1",
+    "marca":"Toyota",
+    "modelo":"Corolla",
+    "anio": 2011
+    },
+    {
+    "id":"2",
+    "marca":"Ford",
+    "modelo":"Fiesta",
+    "anio": 2010
+    }
+]
